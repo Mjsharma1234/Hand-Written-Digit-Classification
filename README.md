@@ -27,32 +27,20 @@ Technology
 Role
 
 Model
-
 Keras, TensorFlow
 
 Core deep learning framework for the CNN.
 
-Backend/Logic
-
-Python
-
+Backend/Logic-Python
 Primary programming language for application logic.
 
-GUI
-
-Pygame
-
+GUI-Pygame
 Handles the drawing canvas, interactive elements, and display loop.
 
-Image Processing
-
-OpenCV (cv2), NumPy
-
+Image Processing-OpenCV (cv2), NumPy
 Used for image resizing, grayscale conversion, padding, and array manipulation.
 
-File Handling
-
-tkinter, json, os
+File Handling-tkinter, json, os
 
 Manages file dialogs (for image upload) and user data persistence.
 
@@ -63,30 +51,6 @@ Follow these steps to set up and run the project locally.
 Prerequisites
 
 You need Python 3.x installed. The application requires a pre-trained model file (bestmodel.h5) to be present in the project directory.
-
-Installation
-
-Clone the repository:
-
-git clone [https://github.com/YourUsername/Handwritten-Digit-Classifier.git](https://github.com/YourUsername/Handwritten-Digit-Classifier.git)
-cd Handwritten-Digit-Classifier
-
-
-Install dependencies:
-This project relies on several key libraries, including pygame, tensorflow, keras, and opencv-python.
-
-pip install pygame numpy tensorflow opencv-python
-# Note: Keras is generally installed with TensorFlow, but can be added if needed.
-
-
-Model File:
-Ensure you have your trained bestmodel.h5 file in the root directory.
-
-Running the Application
-
-Execute the main Python file:
-
-python app.py
 
 
 💡 How to Use
@@ -105,40 +69,24 @@ Press Enter to switch between the Username and Password fields, and again to sub
 
 Once logged in, you enter the main Digit Board:
 
-Action
+Action-Key/Input
 
-Key/Input
+Description-Draw Digit
 
-Description
-
-Draw Digit
-
-Left Mouse Button
-
-Hold the button and move the mouse to draw on the black canvas.
+Left Mouse Button-Hold the button and move the mouse to draw on the black canvas.
 
 Predict
-
 Release Mouse Button
 
 The prediction appears instantly next to your drawing.
 
-Clear Canvas
-
-Press N
-
+Clear Canvas-Press N
 Clears the drawing board for a new digit.
 
-Upload Image
-
-Press O
-
+Upload Image-Press O
 Opens a file dialog to classify a digit from an external image file.
 
-Logout
-
-Press ESC
-
+Logout-Press ESC
 Returns to the Login screen.
 
 💻 Model Architecture (CNN)
@@ -156,11 +104,8 @@ MaxPooling2D layers.
 Dropout for regularization.
 
 Classification Head:
-
 Flatten layer.
-
 Dense layers (e.g., 128 units, ReLU activation).
-
 Final Dense layer with 10 units and Softmax activation for classification across the ten digits (0-9).
 
 🤝 Contribution
